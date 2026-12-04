@@ -1,0 +1,17 @@
+# docker
+docker compose up -d
+docker ps
+docker ps -a
+docker compose start mysql
+docker compose stop mysql
+docker logs <container-name>
+
+
+# Mysql DB
+root, dbroot
+mysql -u root -p
+
+# PostMan - url
+http://localhost:8082/api/inventory?skuCode=iphone_15&quantity=100
+
+
